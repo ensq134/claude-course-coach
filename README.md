@@ -1,5 +1,7 @@
 # Course Coach
 
+![Claude Workshop: Learn by Building, 10 units and 88 lessons](assets/claude-workshop.png)
+
 A Claude skill that turns Claude into a personal tutor for **Claude Workshop: Learn by Building**, an 88-lesson hands-on course on using Claude, one lesson at a time, built around **your own project**.
 
 Instead of reading generic examples, you pick something you actually care about (a YouTube channel, a small business, schoolwork, a hobby, your job), and every example and exercise in the course is based on it.
