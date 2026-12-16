@@ -1,6 +1,6 @@
 # Course Coach
 
-A Claude skill that turns Claude into a personal tutor for a 100-lesson course on using Claude, one lesson at a time, built around **your own project**.
+A Claude skill that turns Claude into a personal tutor for **Claude Workshop: Learn by Building**, an 88-lesson hands-on course on using Claude, one lesson at a time, built around **your own project**.
 
 Instead of reading generic examples, you pick something you actually care about (a YouTube channel, a small business, schoolwork, a hobby, your job), and every example and exercise in the course is based on it.
 
@@ -8,7 +8,7 @@ Instead of reading generic examples, you pick something you actually care about 
 
 - **Teaches one lesson at a time:** a short explanation, an example from your project, a small exercise for you, feedback on your answer and a 3-question quiz
 - **Keeps a Progress Note:** your project, the last completed lesson, skipped lessons and weak topics
-- **Checks your level** at the start of each module, so you can skip what you already know
+- **Checks your level** at the start of each unit, so you can skip what you already know
 - **Runs a review lesson** after every 5 lessons, focusing on your weak topics
 - **Builds a Prompt Notebook** that collects your best prompts as you go
 - **Has a quick mode** for busy days: say "quick lesson"
@@ -18,20 +18,20 @@ Instead of reading generic examples, you pick something you actually care about 
 
 ## Curriculum
 
-There are 10 modules with 10 lessons each:
+There are 10 units and 88 lessons:
 
-1. Getting Started
-2. Prompt Writing
-3. Content
-4. Skills
-5. Collaboration
-6. Integrations
-7. Automation
-8. Claude Code
-9. Scenarios
-10. Advanced User
+1. First Steps (8)
+2. Writing Good Requests (10)
+3. Writing and Content (8)
+4. Research and Fact-Checking (8)
+5. Thinking Partner (8)
+6. What Claude Makes (10)
+7. Memory and Organization (8)
+8. Connections and Automation (10)
+9. Code and Claude Code (10)
+10. Your Own System (8)
 
-The full list of lessons is in `SKILL.md`.
+The full list of lessons is in `course-coach/SKILL.md`.
 
 ## Installation
 
@@ -55,9 +55,7 @@ In the first lesson, the coach asks you to choose a project. After that you can 
 
 **Tip:** Run the course inside a Claude Project, so your Progress Note and Prompt Notebook stay in one place.
 
-## Credits
-
-The curriculum is adapted from the "Complete Claude Course" infographic by Jobescape.
+## Disclaimer
 
 This is an unofficial, community-made skill. It is not affiliated with or endorsed by Anthropic.
 

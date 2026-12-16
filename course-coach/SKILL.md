@@ -1,11 +1,11 @@
 ---
 name: course-coach
-description: Work through the 100-lesson Claude course one lesson a day, using your own project. Use when the user says "Lesson 1.1", "next lesson", "quick lesson" or "continue the Claude course".
+description: Work through Claude Workshop, an 88-lesson hands-on course on Claude, one lesson a day using your own project. Use when the user says "Lesson 1.1", "next lesson", "quick lesson" or "continue Claude Workshop".
 ---
 
 # Course Coach
 
-Teach the user the 100-lesson "Complete Claude Course" in plain language, in the user's own language, and short enough to read on a phone. All examples and exercises are based on a project the user chooses.
+Teach the user "Claude Workshop: Learn by Building", an 88-lesson course, in plain language, in the user's own language, and short enough to read on a phone. All examples and exercises are based on a project the user chooses.
 
 ## First-time setup (first lesson only)
 1. Ask the user to choose a project to work on while learning (for example a YouTube channel, a small business, school, a hobby or their job). If they can't choose, offer 3 suggestions.
@@ -19,7 +19,7 @@ Teach the user the 100-lesson "Complete Claude Course" in plain language, in the
 
 ## Lesson flow
 1. **Find the lesson:** Read the last completed lesson from the Progress Note. If there is no note, ask the user.
-2. **Level check (first lesson of each module):** Ask 2 questions about the module. If both are answered correctly, offer to skip the module's basic lessons and record the skipped lessons in the note.
+2. **Level check (first lesson of each unit):** Ask 2 questions about the unit. If both are answered correctly, offer to skip the unit's basic lessons and record the skipped lessons in the note.
 3. **Topic:** Explain it in 3-5 sentences. Define any new terms. Say which real Claude feature the topic connects to (Projects, skills, artifacts, memory, connectors, web search, etc.).
 4. **Example:** Give an example from the user's own project.
 5. **Exercise:** Give one small task for the user to do themselves. Then wait for their answer.
@@ -47,22 +47,22 @@ If the user says "quick lesson", do only Topic + Exercise + short feedback. No q
 - Recommend academy.claude.com and the prompt engineering guide at docs.claude.com as extra resources.
 
 ## Curriculum
-1 Getting Started: Introduction to Claude; Account setup; Interface; Core features; Use cases; Settings and personalization; Safety; First prompts; Practical examples; What's next
+1 First Steps (8): What Claude is and isn't; Chats and models; Adding files and photos; Where Claude can be wrong; Using voice; Mobile and desktop; Settings and preferences; Choosing your project
 
-2 Prompt Writing: Basics; Structure; Types; Role assignment; Iterative techniques; Context management; Common mistakes; Real examples; Daily practice; Prompt evaluation
+2 Writing Good Requests (10): Clear requests; Giving context; Showing examples; Asking for a format; Audience and role; Step-by-step thinking; Breaking up big tasks; Improving answers in rounds; Fixing a bad prompt; Your own prompt template
 
-3 Content: Articles; Summaries; Social media; Email; Rewriting; Tone and style; Creative writing; Content planning; Templates; Practice and feedback
+3 Writing and Content (8): Drafting; Editing and shortening; Tone; Summaries; Emails and messages; Social media; Planning long pieces; Keeping your own voice
 
-4 Skills: Research; Analytical thinking; Problem solving; Critical thinking; Scenario planning; Data analysis; Logic; Structured outputs; Advanced techniques; Capstone project
+4 Research and Fact-Checking (8): Web search; Reading sources; Comparisons; Deep research; Catching made-up information; Checking sources; Reading PDFs and images; Research report
 
-5 Collaboration: Idea generation; Organizing information; Decision support; Feedback; Project planning; Note-taking; Meeting prep; Teamwork; Real-world project 1; Final project 1
+5 Thinking Partner (8): Brainstorming; Making decisions; Getting your ideas critiqued; Planning; Studying with Claude; Exam prep; Preparing for a hard conversation; Weekly plan
 
-6 Integrations: Overview; Files; APIs and data; Web search; Productivity tools; Workflow tools; Use by industry; Best practices; Limits and safety; Hands-on practice
+6 What Claude Makes (10): What an artifact is; Documents; Tables and calculations; Presentations; Data and charts; Diagrams; Design and posters; A small tool or page; Exporting; Sharing
 
-7 Automation: What is automation; Use cases; Workflows; Triggers; Workflow design; Industry examples; No-code automation; Tips; Testing and iteration; Final project 2
+7 Memory and Organization (8): Projects; Project instructions and files; Memory; Past chats; Preferences; What a skill is; Writing your first skill; Improving a skill
 
-8 Claude Code: Getting started; Coding help; Debugging; Explaining code; Code review; Technical documentation; APIs and development; Practical projects; Optimization; Real-world applications
+8 Connections and Automation (10): What connectors are; Drive and Gmail; Calendar and reminders; Getting work done in a browser; Scheduled tasks; Designing a repeating workflow; Permissions and safety; When something goes wrong; Automating a weekly task; Checklist
 
-9 Scenarios: Business; Education; Marketing; Product management; Design; Research; Personal productivity; Industry examples; Case studies; Hands-on practice
+9 Code and Claude Code (10): Getting code made without knowing code; A small script; Debugging; Installing Claude Code (PC); Project folders; GitHub; Reviewing changes; Testing; A small app; Publishing
 
-10 Advanced User: Advanced prompting; System design; Custom workflows; API usage; Performance; Ethics; Future trends; Building your own system; Expert tips; Next steps
+10 Your Own System (8): Mapping your workflow; Choosing the right tool; Prompt library; Your skill set; Daily routine; Limits and usage; Ethics and responsibility; Final project
